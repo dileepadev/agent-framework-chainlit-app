@@ -2,24 +2,38 @@
 
 AI chat application built with Microsoft Agent Framework, Chainlit, GitHub Models, MCP, and tool calling.
 
+- [Agent Framework Chainlit App](#agent-framework-chainlit-app)
+  - [Features](#features)
+  - [Tech Stack](#tech-stack)
+  - [Project Structure](#project-structure)
+  - [Getting Started](#getting-started)
+  - [Core Capabilities](#core-capabilities)
+    - [Conversation Memory](#conversation-memory)
+    - [Tool Calling](#tool-calling)
+    - [MCP Integration](#mcp-integration)
+    - [GitHub Models](#github-models)
+  - [Future Improvements](#future-improvements)
+  - [License](#license)
+
 ## Features
 
-* Conversational AI chat interface with Chainlit
-* Microsoft Agent Framework integration
-* GitHub Models support
-* Conversation memory
-* Tool calling support
-* MCP (Model Context Protocol) integration
-* Modular and extensible architecture
+- Conversational AI chat interface with Chainlit
+- Microsoft Agent Framework integration
+- GitHub Models support
+- Conversation memory
+- Tool calling support
+- MCP (Model Context Protocol) integration
+- Modular and extensible architecture
 
 ## Tech Stack
 
-* Python
-* Microsoft Agent Framework
-* Chainlit
-* GitHub Models
-* MCP
-* AsyncIO
+- Python 3.14.5
+- Microsoft Agent Framework
+- Chainlit
+- GitHub Models
+- MCP
+- AsyncIO
+- uv (recommended package manager)
 
 ## Project Structure
 
@@ -30,70 +44,15 @@ AI chat application built with Microsoft Agent Framework, Chainlit, GitHub Model
 ├── tools/
 ├── mcp/
 ├── requirements.txt
+├── pyproject.toml
 ├── .env.example
 └── README.md
 ```
 
 ## Getting Started
 
-### 1. Clone the Repository
-
-```bash
-git clone <repo-url>
-cd agent-framework-chainlit-app
-```
-
-### 2. Create Virtual Environment
-
-```bash
-python -m venv .venv
-```
-
-Activate the environment:
-
-#### macOS / Linux
-
-```bash
-source .venv/bin/activate
-```
-
-#### Windows
-
-```bash
-.venv\Scripts\activate
-```
-
-### 3. Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 4. Configure Environment Variables
-
-Create a `.env` file:
-
-```bash
-cp .env.example .env
-```
-
-Add your GitHub token:
-
-```env
-GITHUB_TOKEN=your_token_here
-```
-
-## Run the Application
-
-```bash
-chainlit run app.py -w
-```
-
-Application will start at:
-
-```bash
-http://localhost:8000
-```
+- [Clone and run the existing project](docs/getting-started-existing-project.md)
+- [Create a new project from scratch](docs/getting-started-new-project.md)
 
 ## Core Capabilities
 
@@ -115,12 +74,12 @@ Uses GitHub-hosted AI models for inference.
 
 ## Future Improvements
 
-* Multi-agent orchestration
-* RAG integration
-* Authentication
-* Persistent database memory
-* Docker deployment
-* Streaming responses
+- Multi-agent orchestration
+- RAG integration
+- Authentication
+- Persistent database memory
+- Docker deployment
+- Streaming responses
 
 ## License
 
