@@ -12,7 +12,6 @@ AI chat application built with Microsoft Agent Framework, Chainlit, GitHub Model
     - [Tool Calling](#tool-calling)
     - [MCP Integration](#mcp-integration)
     - [GitHub Models](#github-models)
-  - [Future Improvements](#future-improvements)
   - [License](#license)
 
 ## Features
@@ -71,15 +70,6 @@ Implements Model Context Protocol for structured AI-agent communication.
 ### GitHub Models
 
 Uses GitHub-hosted AI models for inference.
-
-## Future Improvements
-
-- Multi-agent orchestration
-- RAG integration
-- Authentication
-- Persistent database memory
-- Docker deployment
-- Streaming responses
 
 ## License
 
