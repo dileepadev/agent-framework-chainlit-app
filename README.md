@@ -1,8 +1,8 @@
-# Agent Framework Chainlit App
+# Microsoft Agent Framework Chainlit App
 
 AI chat application built with Microsoft Agent Framework, Chainlit, GitHub Models, MCP, and tool calling.
 
-- [Agent Framework Chainlit App](#agent-framework-chainlit-app)
+- [Microsoft Agent Framework Chainlit App](#microsoft-agent-framework-chainlit-app)
   - [Features](#features)
   - [Tech Stack](#tech-stack)
   - [Project Structure](#project-structure)
