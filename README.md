@@ -1,12 +1,11 @@
-# Microsoft Agent Framework Chainlit App
+# Microsoft Agent Framework Chat App
 
-AI chat application built with Microsoft Agent Framework, Chainlit, GitHub Models, MCP, and tool calling.
+AI chat application built with Microsoft Agent Framework, GitHub Models, MCP, tool calling, and conversation memory, using the chat interfaces.
 
-- [Microsoft Agent Framework Chainlit App](#microsoft-agent-framework-chainlit-app)
+- [Microsoft Agent Framework Chat App](#microsoft-agent-framework-chat-app)
   - [Features](#features)
   - [Tech Stack](#tech-stack)
   - [Project Structure](#project-structure)
-  - [Getting Started](#getting-started)
   - [Core Capabilities](#core-capabilities)
     - [Conversation Memory](#conversation-memory)
     - [Tool Calling](#tool-calling)
@@ -16,7 +15,7 @@ AI chat application built with Microsoft Agent Framework, Chainlit, GitHub Model
 
 ## Features
 
-- Conversational AI chat interface with Chainlit
+- Conversational AI chat interface
 - Microsoft Agent Framework integration
 - GitHub Models support
 - Conversation memory
@@ -28,7 +27,6 @@ AI chat application built with Microsoft Agent Framework, Chainlit, GitHub Model
 
 - Python 3.14.5
 - Microsoft Agent Framework
-- Chainlit
 - GitHub Models
 - MCP
 - AsyncIO
@@ -47,11 +45,6 @@ AI chat application built with Microsoft Agent Framework, Chainlit, GitHub Model
 ├── .env.example
 └── README.md
 ```
-
-## Getting Started
-
-- [Clone and run the existing project](docs/getting-started-existing-project.md)
-- [Create a new project from scratch](docs/getting-started-new-project.md)
 
 ## Core Capabilities
 
